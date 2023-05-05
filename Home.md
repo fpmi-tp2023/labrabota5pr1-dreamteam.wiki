@@ -4,7 +4,7 @@
 
 - - -
 
-### Description:
+### Description
 
 A food delivery company is implementing an app that will offer a daily meal plan based on
 body mass index.The plan is selected for 1/3/6 months (more is cheaper).
