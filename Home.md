@@ -12,3 +12,9 @@ Each plan has several menu options (\~3).
 Each menu option contains information about calories, protein/fat/carbohydrate content.
 
 
+***
+
+### Project presentation
+
+[Link](https://www.canva.com/design/DAFh34YYjz8/nRhVgKqEtZxg4F1jN3l_SA/edit)
+
