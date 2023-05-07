@@ -18,3 +18,6 @@ Each menu option contains information about calories, protein/fat/carbohydrate c
 
 [Link](https://www.canva.com/design/DAFh34YYjz8/nRhVgKqEtZxg4F1jN3l_SA/edit)
 
+### GitHub Pages:
+[Link](https://fpmi-tp2023.github.io/labrabota5pr1-dreamteam/)
+
